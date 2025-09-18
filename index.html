@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecoharvest - Sustainable Agriculture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f6fff0;
+            color: #2c5f2d;
+        }
+
+        .hero-section {
+            background: url('./bg.jpg') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        .hero-section h1 {
+            font-size: 4rem;
+            font-weight: bold;
+        }
+
+        .hero-section p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 20px;
+            padding-top: 20px;
+        }
+
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .footer {
+            background-color: #2c5f2d;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .footer a {
+            color: #9ccc65;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .navbar-custom {
+            background-color: #2c5f2d;
+        }
+
+        .navbar-custom .navbar-brand,
+        .navbar-custom .nav-link {
+            color: white;
+        }
+
+        .navbar-custom .nav-link:hover {
+            color: #9ccc65;
+        }
+
+        .btn-custom {
+            background-color: #9ccc65;
+            color: white;
+            border: none;
+        }
+
+        .btn-custom:hover {
+            background-color: #7bb045;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="#">Ecoharvest</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#crops">Crops</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <a href="login.php" class="btn btn-custom me-2">Login</a>
+                    <a href="signup.php" class="btn btn-custom">Signup</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="text-center">
+            <h1>Welcome to Ecoharvest</h1>
+            <p>Your Partner in Sustainable Agriculture</p>
+            <a href="#crops" class="btn btn-success btn-lg">Explore Our Crops</a>
+        </div>
+    </div>
+
+    <!-- Crops Section -->
+    <div class="container my-5" id="crops">
+        <h2 class="section-title">Our Featured Crops</h2>
+        <div class="row">
+            <!-- Crop 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="wheat.png" class="card-img-top" alt="Wheat">
+                    <div class="card-body">
+                        <h5 class="card-title">Wheat</h5>
+                        <p class="card-text">Golden fields of wheat grown sustainably for a healthier tomorrow.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Crop 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="rice.jpg" class="card-img-top" alt="Rice">
+                    <div class="card-body">
+                        <h5 class="card-title">Rice</h5>
+                        <p class="card-text">High-quality rice cultivated with care and eco-friendly practices.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Crop 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="veg.jpg"card-img-top" alt="Vegetables">
+                    <div class="card-body">
+                        <h5 class="card-title">Fresh Vegetables</h5>
+                        <p class="card-text">Locally grown organic vegetables to support healthy living.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="container my-5" id="about">
+        <h2 class="section-title">Why Choose Ecoharvest?</h2>
+        <p class="text-center">Ecoharvest is committed to sustainable farming practices that protect the environment and
+            provide the best quality crops for you. Join us in making the world greener and healthier.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Ecoharvest. All rights reserved. | <a href="#">Privacy Policy</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
